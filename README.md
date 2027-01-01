@@ -20,10 +20,25 @@
 
 ## Install
 
-1. Close the game.
-2. Find the folder that has `vise_core.dll`. Inside it there is a folder called `plugins`.
-3. Download the zip that ends in `EN` from [Releases](../../releases/latest), extract it and copy `HonorRelationshipLock.asi` into `plugins`.
-4. Open the game and load your story. The first time, a notice tells you which key to use.
+1. **Close the game.** Mods in this folder load only when the game starts.
+2. **Download the mod.** Open [Releases](../../releases/latest) and, under **Assets**, click `HonorRelationshipLock-1.0.0-EN.zip`. Do not use "Source code": it does not have the mod ready to use.
+3. **Extract it.** Right-click the zip, choose **Extract All**, and open the new folder. The only file you need is `HonorRelationshipLock.asi`.
+4. **Find your VISE folder.** It is the one that has `vise_core.dll`, usually next to the `.exe` you start the game with. Two examples:
+   - Suspect: press **Windows + R**, paste `%LOCALAPPDATA%\Suspect\mods` and press Enter.
+   - VODKA: the folder that has `vodka.exe`.
+5. **Copy the file.** Open the `plugins` folder inside it and paste `HonorRelationshipLock.asi` there, directly, not in a subfolder. It should end up like this:
+
+   ```text
+   your VISE folder
+   ├── vise_core.dll
+   └── plugins
+       └── HonorRelationshipLock.asi
+   ```
+
+6. **Open the game and load your story.** The first time, a notice near the top of the screen says "Hold O to lock your profiles".
+7. **Try it.** Hold **O** for 1 second. You should see "Profiles LOCKED".
+
+**No notice?** Open `vise.log`, next to `vise_core.dll`, and look for `HonorRelationshipLock.asi`. If it is not there, the file is in the wrong folder or the game was already open when you copied it.
 
 ![On-screen notices](assets/notices.png)
 
@@ -68,10 +83,25 @@ The plugin puts hooks on the eight game functions that change these values. Whil
 
 ### Instalar
 
-1. Cierra el juego.
-2. Busca la carpeta donde está `vise_core.dll`. Dentro hay una carpeta llamada `plugins`.
-3. Descarga el zip que acaba en `ES` desde [Releases](../../releases/latest), descomprímelo y copia `HonorRelationshipLock.asi` dentro de `plugins`.
-4. Abre el juego y carga tu historia. La primera vez, un aviso te dice qué tecla usar.
+1. **Cierra el juego.** Los mods de esta carpeta solo se cargan al abrir el juego.
+2. **Descarga el mod.** Entra en [Releases](../../releases/latest) y, en **Assets**, pulsa `HonorRelationshipLock-1.0.0-ES.zip`. No uses "Source code": ahí no viene el mod listo para usar.
+3. **Descomprímelo.** Haz clic derecho en el zip, elige **Extraer todo** y abre la carpeta nueva. Solo necesitas el archivo `HonorRelationshipLock.asi`.
+4. **Busca tu carpeta de VISE.** Es la que tiene `vise_core.dll`, normalmente junto al `.exe` con el que abres el juego. Dos ejemplos:
+   - Suspect: pulsa **Windows + R**, pega `%LOCALAPPDATA%\Suspect\mods` y pulsa Intro.
+   - VODKA: la carpeta que tiene `vodka.exe`.
+5. **Copia el archivo.** Abre la carpeta `plugins` que hay dentro y pega ahí `HonorRelationshipLock.asi`, directamente, no en una subcarpeta. Debe quedar así:
+
+   ```text
+   tu carpeta de VISE
+   ├── vise_core.dll
+   └── plugins
+       └── HonorRelationshipLock.asi
+   ```
+
+6. **Abre el juego y carga tu historia.** La primera vez, un aviso en la parte de arriba dice "Mantén O para bloquear tus perfiles".
+7. **Pruébalo.** Mantén la **O** 1 segundo. Debe salir "Perfiles BLOQUEADOS".
+
+**¿No sale el aviso?** Abre `vise.log`, que está junto a `vise_core.dll`, y busca `HonorRelationshipLock.asi`. Si no aparece, el archivo está en otra carpeta o el juego ya estaba abierto cuando lo copiaste.
 
 ### Opciones
 
